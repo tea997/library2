@@ -39,21 +39,5 @@
    API_SECRET=cloudinary_apisecret
    ```
 
-4. Start the development servers:
 
-   - Backend/Root:
-     ```bash
-     nodemon backend/server.js
-     ```
-   - Frontend:
-     ```bash
-     cd frontend
-     npm run dev
-     ```
-
-5. Open your browser and visit `http://localhost:5173` to access FavLib.
-
----
-
----
 
